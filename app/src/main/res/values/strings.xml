@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">PintaCast Mobile</string>
+    <string name="refresh">Search again</string>
+    <string name="menu">Menu</string>
+    <string name="searching">Looking for TVs on the network…</string>
+    <string name="choose_device">Choose a TV</string>
+    <string name="badge_pintatv" translatable="false">PintaTV</string>
+    <string name="queue">Play queue</string>
+    <string name="queue_of">Queue of %1$s</string>
+    <string name="queue_hint">Add videos, music, pictures, a folder or a link with the buttons above, or share them from another app.</string>
+    <string name="remote_hint">The TV is playing the queue of another PintaCast. What you do here applies to that queue; your own files are served by this phone while PintaCast stays open.</string>
+    <string name="add_files">Add files</string>
+    <string name="add_folder">Add a folder (in order: episode 2 before 10)</string>
+    <string name="add_url">Add a link</string>
+    <string name="open_list">Open playlist…</string>
+    <string name="save_list">Save queue as playlist…</string>
+    <string name="clear_queue">Clear queue</string>
+    <string name="about">About</string>
+    <string name="about_text">Sends video, music, pictures and links to TVs and DLNA receivers on your network. With PintaTV you can also choose audio tracks and subtitles, adjust subtitles and speed, and share the queue with other PintaCast apps.\n\nIn memory of the Pinta Island tortoise (Chelonoidis abingdonii) and Lonesome George.\n\nMIT license · donatellatech.com/PintaMobile</string>
+    <string name="move">Move</string>
+    <string name="previous">Previous</string>
+    <string name="play_pause">Play / pause</string>
+    <string name="stop">Stop</string>
+    <string name="next">Next</string>
+    <string name="mute">Mute</string>
+    <string name="volume">Volume</string>
+    <string name="audio">Audio</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="subtitles_off">Off</string>
+    <string name="more_settings">Subtitles, speed and sleep timer</string>
+    <string name="only_pintatv">Subtitle size and delay and speed are only available with PintaTV.</string>
+    <string name="sub_size">Subtitle size</string>
+    <string name="sub_delay">Subtitle delay (s)</string>
+    <string name="speed">Speed</string>
+    <string name="sleep">Sleep timer</string>
+    <string name="sleep_off">Off</string>
+    <string name="sleep_after">After this one</string>
+    <string name="sleep_minutes">%1$d min</string>
+    <string name="sleep_left">Stops in %1$s</string>
+    <string name="state_playing">Playing</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_stopped">Stopped</string>
+    <string name="state_loading">Loading…</string>
+    <string name="state_nothing">Nothing playing</string>
+    <string name="state_unreachable">The TV does not respond</string>
+    <string name="link">link</string>
+    <string name="url_title">Add a link</string>
+    <string name="url_hint">Direct link (http, https, rtsp…)</string>
+    <string name="url_name_hint">Title (optional)</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="error_url">Invalid link (it must start with http://, https://, rtsp://…).</string>
+    <string name="error_load">The TV rejected the content.</string>
+    <string name="error_play">The TV could not play the content.</string>
+    <string name="error_no_device">Choose a TV first.</string>
+    <string name="error_start">Could not start the network service.</string>
+    <string name="list_saved">Playlist saved</string>
+    <string name="list_save_error">The playlist could not be saved.</string>
+    <string name="list_read_error">The playlist could not be read.</string>
+    <string name="list_skipped">%1$d entries could not be opened on this phone.</string>
+    <string name="nothing_found">No videos or audio files found.</string>
+    <string name="added">Added: %1$d</string>
+    <string name="settings_title">Playback settings</string>
+    <plurals name="subtitle_count">
+        <item quantity="one">%1$d subtitle</item>
+        <item quantity="other">%1$d subtitles</item>
+    </plurals>
+</resources>

@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+app/.cxx/
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+
+# Firma: nunca en git
+keystore.properties
+*.jks
+*.keystore
+# APK publicados
+app/release/
+release/

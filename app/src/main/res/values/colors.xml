@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#0A6FD6</color>
+    <color name="badge">#1E7A5A</color>
+    <color name="current_row">#330A6FD6</color>
+</resources>
